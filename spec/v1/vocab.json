@@ -3,7 +3,7 @@
   "$id": "https://portable-schema.dev/v1/vocab",
   "$dynamicAnchor": "meta",
   "title": "Portable Schema v1 vocabulary meta-schema",
-  "description": "Syntax of the keywords Portable Schema adds. Their semantics are defined in spec/vocabulary.md.",
+  "description": "Syntax of the keywords Portable Schema adds. Their semantics are defined in spec/keywords.md.",
   "type": [
     "object",
     "boolean"

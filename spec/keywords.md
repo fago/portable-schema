@@ -1,8 +1,10 @@
-# Vocabulary
+# Keywords
 
-This document covers `portable-check`; the other keywords follow.
+The keywords Portable Schema adds to JSON Schema 2020-12. They are extension keywords: a validator supports the dialect by implementing them. This document covers `portable-check`; the other keywords follow.
 
 The syntax of every keyword is defined in [`v1/vocab.json`](v1/vocab.json). This document defines their semantics.
+
+The dialect meta-schema also declares these keywords as a vocabulary, with `$vocabulary` and the URI `https://portable-schema.dev/v1/vocab`. The declaration is optional: validators identify the dialect by `$schema` and don't depend on it.
 
 ## `portable-check`
 

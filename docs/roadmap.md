@@ -5,7 +5,7 @@ Planned work that isn't started yet.
 ## Next
 
 - **Linting.** A `portable-schema lint` command for schema files and site schema dumps, run in CI:
-  - checks against the meta-schema (profile and vocabulary);
+  - checks against the meta-schema (profile and added keywords);
   - every `$ref` resolvable;
   - every `portable-typeBy` template complete;
   - pointers in the allowed Relative JSON Pointer subset;
